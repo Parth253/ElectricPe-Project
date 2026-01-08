@@ -3,85 +3,100 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ElectricPe Mobility Centre Launch Strategy - Hyderabad</title>
+    <title>ElectricPe Hyderabad Mobility Centre - Complete Strategy</title>
     <style>
-        @page {
-            size: A4;
-            margin: 2cm;
-        }
-        
         body {
-            font-family: 'Calibri', Arial, sans-serif;
-            line-height: 1.6;
-            color: #333;
-            max-width: 21cm;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.7;
+            color: #2c3e50;
+            max-width: 1200px;
             margin: 0 auto;
-            padding: 20px;
-            background: white;
+            padding: 40px 20px;
+            background: #f8f9fa;
+        }
+         
+        .header {
+            background: linear-gradient(135deg, #1a472a 0%, #2ecc71 100%);
+            color: white;
+            padding: 40px;
+            border-radius: 12px;
+            margin-bottom: 40px;
+            box-shadow: 0 8px 16px rgba(0,0,0,0.1);
         }
         
         h1 {
-            color: #1a472a;
-            font-size: 24pt;
-            margin-bottom: 10px;
-            border-bottom: 3px solid #2ecc71;
-            padding-bottom: 10px;
+            margin: 0 0 10px 0;
+            font-size: 36px;
+            font-weight: 700;
+        }
+        
+        .subtitle {
+            font-size: 18px;
+            opacity: 0.95;
+            font-weight: 300;
+        }
+        
+        .section {
+            background: white;
+            padding: 35px;
+            margin-bottom: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.05);
         }
         
         h2 {
             color: #1a472a;
-            font-size: 16pt;
-            margin-top: 25px;
-            margin-bottom: 12px;
-            border-left: 4px solid #2ecc71;
-            padding-left: 10px;
+            font-size: 28px;
+            margin-bottom: 20px;
+            border-left: 5px solid #2ecc71;
+            padding-left: 15px;
         }
         
         h3 {
             color: #27ae60;
-            font-size: 13pt;
-            margin-top: 15px;
-            margin-bottom: 8px;
+            font-size: 22px;
+            margin-top: 25px;
+            margin-bottom: 15px;
         }
         
         p {
+            margin-bottom: 15px;
             text-align: justify;
-            margin-bottom: 10px;
-            font-size: 11pt;
         }
         
-        .highlight-box {
+        .highlight {
             background: #e8f5e9;
             border-left: 4px solid #2ecc71;
-            padding: 15px;
-            margin: 15px 0;
-            border-radius: 4px;
-        }
-        
-        .stats-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 15px;
+            padding: 20px;
             margin: 20px 0;
+            border-radius: 6px;
         }
         
-        .stat-box {
+        .metric-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin: 25px 0;
+        }
+        
+        .metric-card {
             background: linear-gradient(135deg, #2ecc71 0%, #27ae60 100%);
             color: white;
-            padding: 20px;
-            border-radius: 8px;
+            padding: 25px;
+            border-radius: 10px;
             text-align: center;
-            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            box-shadow: 0 4px 8px rgba(46, 204, 113, 0.3);
         }
         
-        .stat-number {
-            font-size: 28pt;
+        .metric-value {
+            font-size: 32px;
             font-weight: bold;
             display: block;
+            margin-bottom: 8px;
         }
         
-        .stat-label {
-            font-size: 10pt;
+        .metric-label {
+            font-size: 14px;
             opacity: 0.9;
         }
         
@@ -89,600 +104,1214 @@
             width: 100%;
             border-collapse: collapse;
             margin: 20px 0;
-            font-size: 10pt;
+            font-size: 14px;
         }
         
         th {
             background: #2ecc71;
             color: white;
-            padding: 12px;
+            padding: 14px;
             text-align: left;
-            font-weight: bold;
+            font-weight: 600;
         }
         
         td {
-            padding: 10px 12px;
-            border-bottom: 1px solid #ddd;
+            padding: 12px 14px;
+            border-bottom: 1px solid #ecf0f1;
         }
         
         tr:nth-child(even) {
-            background: #f9f9f9;
-        }
-        
-        .chart-container {
-            margin: 25px 0;
-            padding: 20px;
             background: #f8f9fa;
+        }
+        
+        tr:hover {
+            background: #e8f5e9;
+        }
+        
+        .calculation-box {
+            background: #f8f9fa;
+            border: 2px dashed #2ecc71;
+            padding: 20px;
+            margin: 20px 0;
             border-radius: 8px;
+            font-family: 'Courier New', monospace;
         }
         
-        .bar-chart {
-            display: flex;
-            align-items: flex-end;
-            height: 250px;
-            gap: 15px;
-            margin: 20px 0;
-        }
-        
-        .bar {
-            flex: 1;
-            background: linear-gradient(to top, #27ae60, #2ecc71);
-            border-radius: 4px 4px 0 0;
-            position: relative;
-            display: flex;
-            flex-direction: column;
-            justify-content: flex-end;
-            align-items: center;
-        }
-        
-        .bar-value {
-            position: absolute;
-            top: -25px;
+        .formula {
+            color: #e74c3c;
             font-weight: bold;
-            color: #1a472a;
-            font-size: 11pt;
         }
         
-        .bar-label {
-            margin-top: 10px;
-            font-size: 9pt;
-            text-align: center;
-            color: #555;
-        }
-        
-        .timeline {
-            position: relative;
-            padding-left: 40px;
-            margin: 20px 0;
-        }
-        
-        .timeline-item {
-            position: relative;
-            padding-bottom: 25px;
-        }
-        
-        .timeline-item::before {
-            content: '';
-            position: absolute;
-            left: -32px;
-            top: 5px;
-            width: 14px;
-            height: 14px;
-            border-radius: 50%;
-            background: #2ecc71;
-            border: 3px solid white;
-            box-shadow: 0 0 0 2px #2ecc71;
-        }
-        
-        .timeline-item::after {
-            content: '';
-            position: absolute;
-            left: -26px;
-            top: 19px;
-            width: 2px;
-            height: calc(100% - 10px);
-            background: #2ecc71;
-        }
-        
-        .timeline-item:last-child::after {
-            display: none;
-        }
-        
-        .timeline-content {
-            background: white;
-            padding: 12px;
-            border-left: 3px solid #2ecc71;
-            padding-left: 15px;
-        }
-        
-        .phase-title {
-            font-weight: bold;
-            color: #1a472a;
-            font-size: 11pt;
-            margin-bottom: 5px;
-        }
-        
-        ul {
-            margin: 10px 0;
-            padding-left: 20px;
+        ul, ol {
+            margin: 15px 0;
+            padding-left: 25px;
         }
         
         li {
-            margin-bottom: 8px;
-            font-size: 11pt;
+            margin-bottom: 10px;
         }
         
-        .competitive-table {
-            font-size: 9.5pt;
+        .warning {
+            background: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 6px;
         }
         
-        .icon {
-            display: inline-block;
-            width: 20px;
-            height: 20px;
-            margin-right: 8px;
-            vertical-align: middle;
+        .success {
+            background: #d4edda;
+            border-left: 4px solid #28a745;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 6px;
         }
         
-        @media print {
-            body {
-                background: white;
-            }
-            .no-print {
-                display: none;
-            }
+        .note {
+            font-size: 13px;
+            color: #6c757d;
+            font-style: italic;
+            margin-top: 10px;
         }
     </style>
 </head>
 <body>
-    <h1>ElectricPe Mobility Centre Launch Strategy — Hyderabad</h1>
-    
-    <h2>1. Executive Summary</h2>
-    <div class="highlight-box">
-        <p><strong>Strategic Rationale:</strong> Telangana's aggressive EV incentive framework combined with Hyderabad's tech-savvy demographic and infrastructure gaps presents an optimal market entry opportunity. The state's 100% road tax and registration fee waiver has catalyzed EV registrations to surge from 125,000 to over 200,000 units in FY24-25, representing a 60% year-over-year growth trajectory. ElectricPe's integrated mobility centre model—combining multi-brand retail, charging network access, and comprehensive after-sales services—directly addresses the three critical barriers to EV adoption: range anxiety, limited vehicle choice, and fragmented service infrastructure.</p>
-    </div>
-    
-    <div class="stats-grid">
-        <div class="stat-box">
-            <span class="stat-number">60%</span>
-            <span class="stat-label">EV Registration Growth (YoY)</span>
-        </div>
-        <div class="stat-box">
-            <span class="stat-number">1,066</span>
-            <span class="stat-label">Public Charging Stations</span>
-        </div>
-        <div class="stat-box">
-            <span class="stat-number">100%</span>
-            <span class="stat-label">Road Tax Waiver</span>
-        </div>
+    <div class="header">
+        <h1>ElectricPe Mobility Centre - Hyderabad</h1>
+        <div class="subtitle">Complete Launch Strategy & 3-Year Business Plan with Realistic Financials</div>
     </div>
 
-    <h2>2. City Selection: Strategic Analysis of Hyderabad</h2>
-    
-    <h3>2.1 Policy Environment & Regulatory Support</h3>
-    <p>Telangana's EV policy framework (effective November 2024) represents one of India's most comprehensive state-level incentive structures. The policy eliminates financial barriers through 100% exemption on road tax and registration fees across all EV categories—two-wheelers, three-wheelers, passenger vehicles, and commercial fleets. Unlike neighboring states with capped incentives, Telangana's uncapped approach particularly benefits higher-value vehicle segments, making premium EVs more accessible to aspirational buyers.</p>
-    
-    <p>The immediate market response validates the policy's effectiveness: December 2024 registrations tripled compared to the previous year, with the state government projecting 230,000 total EVs by end of 2025. Additionally, the state's 25% capital subsidy on charging infrastructure installation (up to ₹30 lakhs per station) de-risks our charging network expansion plans. The Telangana State Renewable Energy Development Corporation (TGREDCO) has committed to installing 138 public charging stations, signaling long-term government commitment beyond tax incentives.</p>
-
-    <h3>2.2 Infrastructure Landscape & Opportunity Gaps</h3>
-    <div class="chart-container">
-        <h4 style="text-align: center; color: #1a472a; margin-bottom: 15px;">Top 6 States by Public EV Charging Infrastructure</h4>
-        <div class="bar-chart">
-            <div class="bar" style="height: 100%;">
-                <span class="bar-value">6,097</span>
+    <div class="section">
+        <h2>Executive Summary</h2>
+        <p>Look, here's the deal with Hyderabad: it's probably one of the best cities in India right now to launch an EV mobility centre. Why? Three simple reasons that actually matter.</p>
+        
+        <p>First, Telangana government just went all-in on EVs. They're offering 100% - yes, full waiver - on road tax and registration fees. This kicked off in late 2024, and immediately, EV registrations jumped from about 125,000 to over 200,000. That's 60% growth in one year. When policy creates that kind of momentum, you want to ride that wave.</p>
+        
+        <p>Second, the infrastructure situation. Hyderabad has around 1,066 public charging stations right now. Karnataka has 6,097. Maharashtra has 4,155. So Hyderabad is underserved, which means there's real opportunity.</p>
+        
+        <p>Third, the demographics are perfect. You've got 1.5 million IT and professional workers in the city. These folks are digitally savvy, environmentally conscious, and already comfortable with app-based services.</p>
+        
+        <div class="metric-grid">
+            <div class="metric-card">
+                <span class="metric-value">₹1 Cr</span>
+                <span class="metric-label">Initial Investment</span>
             </div>
-            <div class="bar" style="height: 68%;">
-                <span class="bar-value">4,155</span>
+            <div class="metric-card">
+                <span class="metric-value">18-20</span>
+                <span class="metric-label">Months to Breakeven</span>
             </div>
-            <div class="bar" style="height: 38%;">
-                <span class="bar-value">2,326</span>
+            <div class="metric-card">
+                <span class="metric-value">25+</span>
+                <span class="metric-label">EV Models</span>
             </div>
-            <div class="bar" style="height: 32%;">
-                <span class="bar-value">1,967</span>
-            </div>
-            <div class="bar" style="height: 29%;">
-                <span class="bar-value">1,781</span>
-            </div>
-            <div class="bar" style="height: 17%;">
-                <span class="bar-value">1,066</span>
-            </div>
-        </div>
-        <div style="display: flex; gap: 15px; font-size: 9pt; justify-content: space-around;">
-            <div class="bar-label">Karnataka</div>
-            <div class="bar-label">Maharashtra</div>
-            <div class="bar-label">Uttar Pradesh</div>
-            <div class="bar-label">Delhi</div>
-            <div class="bar-label">Tamil Nadu</div>
-            <div class="bar-label">Telangana</div>
-        </div>
-    </div>
-    
-    <p>While Telangana ranks sixth nationally in charging infrastructure with 1,066 public stations, this represents a significant growth opportunity rather than a saturated market. The EV-to-charger ratio in Hyderabad (~188 EVs per charger) exceeds the national average of 200:1 but remains far below optimal levels seen in mature markets (20-30:1). Critically, existing chargers are concentrated in commercial corridors (HITEC City, Financial District), leaving residential neighborhoods and peripheral areas underserved. This spatial mismatch between charging supply and residential demand creates persistent range anxiety, particularly for middle-income buyers in areas like Kukatpally, Miyapur, and Eastern Hyderabad (LB Nagar, Uppal).</p>
-
-    <h3>2.3 Demographic & Economic Fundamentals</h3>
-    <p>Hyderabad's metropolitan population of 10 million includes approximately 1.5 million IT and professional services workers, representing India's fourth-largest tech workforce after Bengaluru, Pune, and NCR. This demographic cohort exhibits three characteristics critical for EV adoption: (1) disposable income 40-60% above state averages, (2) digital-first consumption behaviors aligned with app-based EV services, and (3) environmental consciousness driven by exposure to global sustainability trends.</p>
-    
-    <p>The city's rapid urbanization—ranked 4th globally by Savills for future growth potential—is driving infrastructure expansion along the Outer Ring Road corridor and beyond. New residential developments in Narsingi, Kokapet, and Kollur are creating greenfield opportunities for EV infrastructure integrated into township planning. Furthermore, Hyderabad's traffic congestion (average commute time 45 minutes, up 18% since 2020) makes cost-efficient EVs increasingly attractive for daily commuters facing escalating fuel expenses.</p>
-
-    <h2>3. Market Research & Opportunity Sizing</h2>
-    
-    <h3>3.1 National EV Market Dynamics</h3>
-    <p>India's EV market reached 2.04 million units in FY2024-25, representing 15.7% year-over-year growth despite overall auto sector headwinds. This growth is structurally driven by regulatory mandates (FAME-II subsidies, state incentives), declining battery costs (down 89% since 2010), and expanding model availability (now 60+ EV models across segments versus 12 in 2020).</p>
-
-    <div class="chart-container">
-        <h4 style="text-align: center; color: #1a472a; margin-bottom: 15px;">EV Market Composition by Segment (FY24-25)</h4>
-        <div style="display: flex; gap: 20px; justify-content: center; flex-wrap: wrap;">
-            <div style="text-align: center;">
-                <div style="width: 120px; height: 120px; border-radius: 50%; background: conic-gradient(#2ecc71 0% 59.4%, #27ae60 59.4% 82.7%, #1a8754 82.7% 89.3%, #16734a 89.3% 90.9%, #27ae60 90.9% 100%); margin: 0 auto 10px;"></div>
-            </div>
-            <div style="align-self: center;">
-                <div style="margin: 8px 0;"><span style="display: inline-block; width: 15px; height: 15px; background: #2ecc71; margin-right: 8px;"></span>Two-Wheelers: 59.4%</div>
-                <div style="margin: 8px 0;"><span style="display: inline-block; width: 15px; height: 15px; background: #27ae60; margin-right: 8px;"></span>E-Rickshaws: 23.3%</div>
-                <div style="margin: 8px 0;"><span style="display: inline-block; width: 15px; height: 15px; background: #1a8754; margin-right: 8px;"></span>Passenger 3W: 6.6%</div>
-                <div style="margin: 8px 0;"><span style="display: inline-block; width: 15px; height: 15px; background: #16734a; margin-right: 8px;"></span>Cargo 3W: 1.6%</div>
-                <div style="margin: 8px 0;"><span style="display: inline-block; width: 15px; height: 15px; background: #27ae60; margin-right: 8px;"></span>Four-Wheelers: 5.7%</div>
-            </div>
-        </div>
-    </div>
-
-    <p>Two-wheelers dominate with 1.21 million units (59.4% share), driven by last-mile connectivity needs and lower price points (₹70,000-₹1.5 lakhs). High-speed electric scooters from Ola Electric, Ather, TVS, and Bajaj have achieved 6.2% penetration of the overall two-wheeler market—a critical tipping point suggesting mainstream acceptance. The three-wheeler segment (e-autos and e-rickshaws at 30% combined share) is experiencing rapid fleet electrification driven by superior total cost of ownership economics: operators report 60-70% lower per-kilometer costs compared to CNG alternatives.</p>
-
-    <h3>3.2 Customer Segmentation & Buying Behaviors</h3>
-    <p><strong>B2C Retail Segment:</strong> Individual buyers prioritize total cost of ownership over upfront price, with 68% of EV purchasers citing "lower running costs" as the primary motivation. However, 47% report range anxiety as a deterrent, and 52% express confusion about model selection given proliferating options. This segment values test-drive experiences, transparent financing, and post-purchase support—all services consolidated in ElectricPe's mobility centre model. First-time vehicle buyers (35% of market) particularly benefit from educational touchpoints that traditional dealerships lack.</p>
-    
-    <p><strong>B2B Fleet Segment:</strong> Commercial operators—delivery services (Zomato, Swiggy, Amazon), ride-hailing platforms (Ola, Uber), and logistics firms—are aggressively electrifying to reduce operational expenses and meet corporate sustainability commitments. Uber's target of 25,000 EVs by 2026 and Amazon's 10,000-vehicle pledge create immediate bulk procurement opportunities. These buyers prioritize uptime guarantees, maintenance packages, and dedicated charging infrastructure—services ElectricPe can bundle through corporate partnerships. Fleet customers also drive higher lifetime value through recurring charging subscriptions and service contracts.</p>
-
-    <h3>3.3 Competitive Landscape Analysis</h3>
-    <p>The Hyderabad EV retail ecosystem comprises three competitive layers: (1) <strong>OEM-owned experience centers</strong> (Tata Motors EV Hub, Ather Space, Ola Electric showrooms) offering single-brand immersive experiences but limited choice; (2) <strong>Multi-brand EV retailers</strong> (emerging players like EV Hub, Atiya's EV) providing comparison shopping but lacking integrated charging solutions; and (3) <strong>Charging network operators</strong> (ChargeZone, Tata Power, Kazam) focused on infrastructure deployment without retail touchpoints.</p>
-
-    <p>ElectricPe's differentiation lies in vertical integration: combining multi-brand vehicle retail with aggregated charging network access (25,000+ chargers nationwide) and comprehensive ownership services (insurance, financing, home charger installation). This "full-stack" approach addresses the fragmented customer journey that competitors force buyers to navigate across multiple providers. Additionally, ElectricPe's app-first model generates valuable usage data enabling personalized recommendations—a capability absent in traditional dealership models.</p>
-
-    <h2>4. Location Strategy & Site Selection Framework</h2>
-    
-    <h3>4.1 Target Zone Identification</h3>
-    <table>
-        <thead>
-            <tr>
-                <th>Zone</th>
-                <th>Primary Demographic</th>
-                <th>Footfall Profile</th>
-                <th>Strategic Rationale</th>
-            </tr>
-        </thead>
-        <tbody>
-            <tr>
-                <td><strong>HITEC City / Gachibowli</strong></td>
-                <td>IT professionals, 25-40 age group, ₹8-20L income</td>
-                <td>200K+ daily (workdays), concentrated 9AM-7PM</td>
-                <td>Highest EV affinity demographic; proximity to major employers (Google, Microsoft, Deloitte); existing charger utilization 85%+</td>
-            </tr>
-            <tr>
-                <td><strong>Kukatpally / Miyapur</strong></td>
-                <td>Middle-income families, mixed age, ₹4-10L income</td>
-                <td>150K+ daily (residential + commercial mix)</td>
-                <td>Largest residential catchment (500K+ population); Manjeera Mall anchor for foot traffic; underserved by charging infrastructure</td>
-            </tr>
-            <tr>
-                <td><strong>Banjara Hills / Jubilee Hills</strong></td>
-                <td>Affluent buyers, premium vehicle segment</td>
-                <td>80K+ daily (high purchasing power)</td>
-                <td>Premium EV segment opportunity (Audi e-tron, BYD Atto 3); brand positioning among early adopters; low price sensitivity</td>
-            </tr>
-            <tr>
-                <td><strong>Secunderabad</strong></td>
-                <td>Transit commuters, diverse demographics</td>
-                <td>180K+ daily (transit hub)</td>
-                <td>High visibility at transport interchange; captures inter-city travelers; existing commercial density supports services business</td>
-            </tr>
-        </tbody>
-    </table>
-
-    <h3>4.2 Site Evaluation Criteria & Recce Protocol</h3>
-    <p><strong>Phase 1 - Data-Driven Shortlisting:</strong> Deploy geospatial analysis using GHMC traffic data, Google Maps mobility patterns, and competitor location mapping to identify 10-12 candidate sites. Prioritize locations within 500m of major arterial roads (Outer Ring Road, Mehdipatnam-Gachibowli corridor) and existing EV charging clusters (indicating proven demand). Cross-reference with real estate availability using commercial property databases.</p>
-
-    <p><strong>Phase 2 - Physical Reconnaissance:</strong> Conduct site visits during peak hours (weekdays 6-8PM, weekends 11AM-3PM) to measure actual foot traffic and vehicular movement. Document visibility from main roads, parking availability (minimum 15-20 vehicle capacity for test drives), and ambient competition. Assess site accessibility—EV customers strongly prefer ground-floor, street-level locations over mall basements (42% customer preference differential per ElectricPe's Bengaluru data).</p>
-
-    <p><strong>Phase 3 - Infrastructure Audit:</strong> Verify electrical grid capacity with local power distribution company (Telangana Southern Power Distribution Company). Mobility centres require minimum 100kW load for concurrent fast charging (4-6 DC chargers) plus showroom operations. Confirm three-phase power availability and transformer proximity. Additionally, validate water supply for vehicle washing services and internet connectivity (minimum 50 Mbps for POS systems and app integration).</p>
-
-    <p><strong>Phase 4 - Regulatory & Partnership Validation:</strong> Engage with GHMC for NOC requirements, fire safety clearances, and signage permissions. Meet building owners or mall management to negotiate lease terms (target: 3+3 year renewable lease with first-year rent-free fit-out period). Coordinate with TGREDCO regarding potential co-location with government-planned charging hubs for shared infrastructure costs.</p>
-
-    <h2>5. Manpower Planning & Organizational Development</h2>
-
-    <h3>5.1 Organizational Structure</h3>
-    <p><strong>Core Team (Phase 1 - Launch):</strong> 8-12 full-time employees structured across four functional verticals:</p>
-    
-    <ul>
-        <li><strong>Centre Manager (1):</strong> P&L ownership, stakeholder management, cross-functional coordination with HQ operations, government liaison</li>
-        <li><strong>Sales & Customer Experience (3-4):</strong> EV product specialists for consultative selling, test-drive coordinators, financing advisors certified in NBFC partnerships</li>
-        <li><strong>Technical Operations (2-3):</strong> Certified EV technicians (Level 2 high-voltage certification), charging infrastructure technicians for installation and maintenance</li>
-        <li><strong>Customer Support & Administration (2-3):</strong> Front desk / CRM management, inventory control, accounts payable/receivable, facility management</li>
-    </ul>
-
-    <p><strong>Expansion Team (Month 6+):</strong> As monthly sales exceed 30 units, augment with dedicated roles: fleet sales manager (B2B focus), digital marketing coordinator, senior technician for home charger installations, and service advisor for post-sales.</p>
-
-    <h3>5.2 Recruitment Strategy</h3>
-    <p>Source candidates through multi-channel approach: (1) <strong>Industry Transfers</strong>—target sales staff from premium two-wheeler dealerships (Honda, TVS, Yamaha) and automotive service centres, offering 15-25% compensation premiums; (2) <strong>Institutional Partnerships</strong>—recruit from ITIs and polytechnics offering EV technician courses (e.g., Government ITI Balanagar's 6-month EV maintenance program), capturing talent before competitor absorption; (3) <strong>Digital Platforms</strong>—LinkedIn targeted campaigns and Naukri postings emphasizing "future of mobility" positioning to attract early-career professionals motivated by industry transformation narratives.</p>
-
-    <h3>5.3 Comprehensive Training Program</h3>
-    <p><strong>Foundational Knowledge Module:</strong> 40-hour intensive covering EV fundamentals—battery chemistry (lithium-ion vs. LFP), powertrain architecture, regenerative braking systems, and thermal management. Include hands-on sessions with actual vehicle teardowns. Certification through Automotive Skills Development Council (ASDC) standards ensures credibility with technically-inclined customers.</p>
-
-    <p><strong>Product & Brand Training Module:</strong> Deep-dive into each OEM partner's offerings—conduct sessions with representatives from Ola Electric, Ather, TVS, Tata Motors, and MG Motors to understand unique value propositions, feature differentiation, and common customer objections. Sales team should be able to recommend optimal models based on customer use cases (urban commute vs. highway travel, individual vs. family use).</p>
-
-    <p><strong>Systems & Processes Module:</strong> Hands-on training with ElectricPe's proprietary systems—CRM for lead management, inventory management software, mobile app demonstration workflows, and POS systems for transaction processing. Practice scenario-based selling (e.g., "customer hesitant about charging availability" or "fleet buyer seeking bulk discount negotiation").</p>
-
-    <p><strong>Ongoing Development:</strong> Monthly refresher sessions on new model launches, quarterly safety recertification (high-voltage handling protocols), and biannual soft-skills workshops (consultative selling, conflict resolution). Implement mentorship program pairing new hires with experienced staff. Incentivize continuous learning through certification bonuses (₹5,000-10,000 per relevant credential achieved).</p>
-
-    <h2>6. Launch Campaign Strategy: Pre-Launch, Launch & Post-Launch</h2>
-
-    <div class="timeline">
-        <div class="timeline-item">
-            <div class="timeline-content">
-                <div class="phase-title">PRE-LAUNCH (T-8 to T-2)</div>
-                <p><strong>Awareness Building:</strong> Execute teaser campaign across digital channels—Instagram/Facebook carousel ads highlighting "EV Revolution Coming to Hyderabad" with countdown timer. Leverage Telangana's 100% tax waiver news cycle through sponsored content on Times of India and Deccan Chronicle. Create anticipation through "waitlist" sign-ups offering early access to launch promotions.</p>
-                
-                <p><strong>Strategic Partnerships:</strong> Formalize agreements with fleet operators—approach Uber/Ola driver partners through union leadership, offer exclusive financing packages (0% down payment for first 50 drivers). Partner with residential societies in Kukatpally and Gachibowli for on-site demo days, leveraging society WhatsApp groups for hyper-local targeting.</p>
-                
-                <p><strong>Influencer Engagement:</strong> Collaborate with 5-7 Hyderabad-based tech/sustainability influencers (50K-200K followers) for sponsored content. Provide week-long EV test-drives in exchange for honest reviews and mobility centre visit vlogs. Micro-influencer strategy particularly effective given regional authenticity.</p>
+            <div class="metric-card">
+                <span class="metric-value">15K+</span>
+                <span class="metric-label">Charging Network</span>
             </div>
         </div>
         
-        <div class="timeline-item">
-            <div class="timeline-content">
-                <div class="phase-title">LAUNCH (Grand Opening)</div>
-                <p><strong>Event Execution:</strong> Weekend inauguration featuring Government EV Cell officials, OEM executives, and media. Structure as customer-centric experience rather than formal ceremony—multiple test-drive loops, charging demos, VR simulations of long-distance EV travel (addressing range anxiety), and "Ask Me Anything" sessions with EV experts.</p>
-                
-                <p><strong>Promotional Mechanics:</strong> Time-limited offers creating urgency: (1) First 25 buyers receive complimentary home charger installation (₹15,000 value), (2) Extended free charging from 1 year to 18 months, (3) Zero-cost EMI for 3 months through Greaves Finance partnership, (4) Trade-in bonus: ₹10,000 additional for petrol scooter exchange.</p>
-                
-                <p><strong>Media Strategy:</strong> Press release distributed to 30+ regional and national outlets emphasizing ElectricPe's Bengaluru success metrics (6% market share capture within 12 months). Arrange exclusive interviews with founder/CEO for ET Auto and Economic Times. Live social media coverage with real-time customer testimonials.</p>
-            </div>
+        <div class="highlight">
+            <p><strong>The Bottom Line:</strong> This isn't just another dealership. ElectricPe's model solves three biggest problems: (1) Confusing choice - we offer multiple brands, (2) Range anxiety - 1 year free charging across 15,000+ stations, (3) Fragmented experience - we handle everything from test ride to after-sales.</p>
+            
+            <p>Based on ElectricPe's Bengaluru performance (15% market share for e-2Ws), we're projecting:</p>
+            <ul>
+                <li><strong>Year 1:</strong> Burn of ₹42-48 lakhs (setup + ramp-up)</li>
+                <li><strong>Year 2:</strong> Breakeven around Month 18-20</li>
+                <li><strong>Year 3:</strong> EBITDA positive with 12-15% margins</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>1. Market Reality Check - Where India's EV Market Actually Stands</h2>
+        
+        <h3>1.1 The National Picture</h3>
+        <p>India sold 1.28 million electric two-wheelers in 2025. That's up from 1.14 million in 2024 - about 11% growth. Now, 11% sounds modest compared to the 33% growth we saw in 2023-24. What happened?</p>
+        
+        <p>Two things. First, FAME-II subsidies got reduced significantly in mid-2024. Second, the early adopter wave is saturated. We're now entering the "pragmatic buyer" phase - people who need convincing on TCO and reliability, not hype.</p>
+        
+        <div class="highlight">
+            <p><strong>Key Insight:</strong> Of India's 20.29 million total two-wheeler sales in 2025, EVs represented just 6.3%. We're still in single digits. The opportunity is massive.</p>
         </div>
         
-        <div class="timeline-item">
-            <div class="timeline-content">
-                <div class="phase-title">POST-LAUNCH (Months 1-6)</div>
-                <p><strong>Customer Retention Engine:</strong> Implement automated CRM workflows—Day 3 satisfaction call, Day 7 service reminder, Month 1 check-in. Launch loyalty program where every charging session earns 2% value in ElectricPe credits (redeemable on accessories or services). Quarterly "EV Owners Meetup" builds community and generates word-of-mouth.</p>
-                
-                <p><strong>Referral Amplification:</strong> Incentivize advocacy through dual-sided referral program—referrer receives ₹2,000 charging credit, referee gets ₹1,000 discount on purchase. Track referral source to identify power users (customers generating 5+ referrals receive VIP benefits: priority servicing, dedicated relationship manager).</p>
-                
-                <p><strong>Data-Driven Optimization:</strong> Weekly analytics review tracking: (1) Foot traffic to test-drive conversion, (2) Test-drive to purchase conversion, (3) Average transaction value, (4) Charging station utilization rates, (5) Customer satisfaction scores (NPS). Use insights to refine sales pitches, adjust inventory mix, and optimize staffing schedules.</p>
-            </div>
+        <p><strong>Market Leaders (2025):</strong></p>
+        <table>
+            <thead>
+                <tr>
+                    <th>Brand</th>
+                    <th>Units Sold</th>
+                    <th>Market Share</th>
+                    <th>YoY Change</th>
+                    <th>What This Tells Us</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>TVS iQube</td>
+                    <td>298,867</td>
+                    <td>23.5%</td>
+                    <td>+35%</td>
+                    <td>Legacy brand trust matters</td>
+                </tr>
+                <tr>
+                    <td>Bajaj Chetak</td>
+                    <td>269,836</td>
+                    <td>21%</td>
+                    <td>+39%</td>
+                    <td>Premium heritage works</td>
+                </tr>
+                <tr>
+                    <td>Ather Energy</td>
+                    <td>200,785</td>
+                    <td>16%</td>
+                    <td>+59%</td>
+                    <td>Tech-focused gaining fast</td>
+                </tr>
+                <tr>
+                    <td>Ola Electric</td>
+                    <td>199,316</td>
+                    <td>15.6%</td>
+                    <td>-51%</td>
+                    <td>Service issues killed them</td>
+                </tr>
+                <tr>
+                    <td>Hero Vida</td>
+                    <td>109,167</td>
+                    <td>8.5%</td>
+                    <td>+150%</td>
+                    <td>Strong dealer network helping</td>
+                </tr>
+            </tbody>
+        </table>
+        
+        <p class="note">Source: Vahan portal data, Autocar Professional, January 2025</p>
+        
+        <p><strong>Ola's Lesson:</strong> They had 35.5% market share in 2024. They crashed to 15.6% in 2025 (-51%) because of terrible service. Customers complained loudly about unresponsive service centers, long wait times, unresolved issues. This is exactly why our integrated service model matters.</p>
+        
+        <h3>1.2 Hyderabad Specific Opportunity</h3>
+        
+        <p><strong>The Policy Catalyst:</strong> November 2024 - Telangana announced 100% exemption on road tax and registration for ALL EV categories. And it's uncapped. Other states cap benefits at ₹1.5-3 lakhs. Impact? December 2024 registrations tripled vs. December 2023.</p>
+        
+        <div class="calculation-box">
+<p><strong>TAM/SAM/SOM for Hyderabad:</strong></p>
+
+<p><span class="formula">TAM (Total Addressable Market):</span>
+Hyderabad metro: 10M population
+Households: 10M / 4.5 = 2.22M
+Two-wheeler ownership (42%): 932,000 households
+At 15% EV penetration by 2027: <span class="formula">140,000 EVs</span></p>
+
+<p><span class="formula">SAM (Serviceable):</span>
+Target: Income ₹4L+, Age 22-45, EV consideration
+932K × 40% (income) × 65% (EV interest) = 242,000
+At 15% penetration: <span class="formula">36,300 potential customers</span></p>
+
+<p><span class="formula">SOM (Our 3-Year Target):</span>
+Year 1: 1.2% of SAM = 436 vehicles
+Year 2: 2.5% of SAM = 908 vehicles
+Year 3: 4.0% of SAM = 1,452 vehicles
+<span class="formula">Total: ~2,800 vehicles over 3 years</span></p>
+        </div>
+        
+        <p><strong>Why realistic?</strong> ElectricPe captured 15% Bengaluru e-2W market in 12-18 months. Bengaluru's market is 4× larger. Targeting 4% by Year 3 in Hyderabad is conservative.</p>
+    </div>
+
+    <div class="section">
+        <h2>2. Initial Setup - The ₹1 Crore Breakdown</h2>
+        
+        <p>Let's be specific about where every rupee goes:</p>
+        
+        <table>
+            <thead>
+                <tr>
+                    <th>Category</th>
+                    <th>Item</th>
+                    <th>Cost (₹L)</th>
+                    <th>Reasoning</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr style="background: #fff3cd;">
+                    <td colspan="4"><strong>REAL ESTATE (₹33.5L)</strong></td>
+                </tr>
+                <tr>
+                    <td>Security Deposit</td>
+                    <td>10 months @ ₹2.75L</td>
+                    <td>27.50</td>
+                    <td>Refundable after lease</td>
+                </tr>
+                <tr>
+                    <td>First Month Rent</td>
+                    <td>Gachibowli location</td>
+                    <td>2.75</td>
+                    <td>2,500 sq ft @ ₹110/sq ft</td>
+                </tr>
+                <tr>
+                    <td>Brokerage</td>
+                    <td>1 month standard</td>
+                    <td>2.75</td>
+                    <td>Commercial RE practice</td>
+                </tr>
+                <tr>
+                    <td>Legal/Agreement</td>
+                    <td>Lease drafting</td>
+                    <td>0.50</td>
+                    <td>Lawyer + stamp duty</td>
+                </tr>
+                <tr style="background: #fff3cd;">
+                    <td colspan="4"><strong>INTERIOR & SETUP (₹24.5L)</strong></td>
+                </tr>
+                <tr>
+                    <td>Flooring</td>
+                    <td>Vitrified tiles</td>
+                    <td>3.50</td>
+                    <td>2,500 sq ft premium finish</td>
+                </tr>
+                <tr>
+                    <td>Ceiling & Lights</td>
+                    <td>False ceiling + LEDs</td>
+                    <td>4.00</td>
+                    <td>Track lighting for vehicles</td>
+                </tr>
+                <tr>
+                    <td>Display Platforms</td>
+                    <td>10 vehicle pedestals</td>
+                    <td>2.50</td>
+                    <td>Rotating platforms included</td>
+                </tr>
+                <tr>
+                    <td>Customer Lounge</td>
+                    <td>Furniture & fixtures</td>
+                    <td>2.00</td>
+                    <td>Sofas, tables, water cooler</td>
+                </tr>
+                <tr>
+                    <td>Office Setup</td>
+                    <td>Workstations</td>
+                    <td>1.50</td>
+                    <td>6-8 desks, meeting table</td>
+                </tr>
+                <tr>
+                    <td>Branding</td>
+                    <td>Signage + decals</td>
+                    <td>3.50</td>
+                    <td>Outdoor LED + interior brand</td>
+                </tr>
+                <tr>
+                    <td>AC Installation</td>
+                    <td>6-7 units (3-ton)</td>
+                    <td>4.50</td>
+                    <td>Critical for customer comfort</td>
+                </tr>
+                <tr>
+                    <td>Electrical Work</td>
+                    <td>Heavy load setup</td>
+                    <td>3.00</td>
+                    <td>Three-phase, washrooms</td>
+                </tr>
+                <tr style="background: #fff3cd;">
+                    <td colspan="4"><strong>TECHNOLOGY (₹3L)</strong></td>
+                </tr>
+                <tr>
+                    <td>POS & Inventory</td>
+                    <td>Software + hardware</td>
+                    <td>1.50</td>
+                    <td>2 terminals with licenses</td>
+                </tr>
+                <tr>
+                    <td>CCTV Security</td>
+                    <td>8-camera system</td>
+                    <td>1.00</td>
+                    <td>DVR + monitoring</td>
+                </tr>
+                <tr>
+                    <td>Internet</td>
+                    <td>100 Mbps leased line</td>
+                    <td>0.50</td>
+                    <td>Routers + WiFi APs</td>
+                </tr>
+                <tr style="background: #fff3cd;">
+                    <td colspan="4"><strong>CHARGING INFRASTRUCTURE (₹13.5L)</strong></td>
+                </tr>
+                <tr>
+                    <td>AC Chargers</td>
+                    <td>4 units × 7.4 kW</td>
+                    <td>3.00</td>
+                    <td>₹75K each for demo use</td>
+                </tr>
+                <tr>
+                    <td>DC Fast Chargers</td>
+                    <td>2 units × 30 kW</td>
+                    <td>8.00</td>
+                    <td>₹4L each - test fleet quick charge</td>
+                </tr>
+                <tr>
+                    <td>Installation</td>
+                    <td>Grid approval + work</td>
+                    <td>2.50</td>
+                    <td>TSSPDCL approval, transformer</td>
+                </tr>
+                <tr style="background: #fff3cd;">
+                    <td colspan="4"><strong>INVENTORY (₹18L)</strong></td>
+                </tr>
+                <tr>
+                    <td>Display Units</td>
+                    <td>8 vehicles</td>
+                    <td>5.00</td>
+                    <td>OEM provides at cost - refundable</td>
+                </tr>
+                <tr>
+                    <td>Ready Stock</td>
+                    <td>5 bestsellers</td>
+                    <td>5.50</td>
+                    <td>2×₹1.2L, 2×₹95K, 1×₹75K</td>
+                </tr>
+                <tr>
+                    <td>Test Fleet</td>
+                    <td>6 vehicles</td>
+                    <td>6.00</td>
+                    <td>Company registered vehicles</td>
+                </tr>
+                <tr>
+                    <td>Accessories</td>
+                    <td>Helmets, locks, chargers</td>
+                    <td>1.50</td>
+                    <td>For retail sale</td>
+                </tr>
+                <tr style="background: #fff3cd;">
+                    <td colspan="4"><strong>LICENSES & COMPLIANCE (₹1.5L)</strong></td>
+                </tr>
+                <tr>
+                    <td>Various</td>
+                    <td>Trade, Fire NOC, GST, Insurance</td>
+                    <td>1.50</td>
+                    <td>All regulatory requirements</td>
+                </tr>
+                <tr style="background: #fff3cd;">
+                    <td colspan="4"><strong>PRE-LAUNCH MARKETING (₹5L)</strong></td>
+                </tr>
+                <tr>
+                    <td>Digital Setup</td>
+                    <td>Website + campaigns</td>
+                    <td>2.00</td>
+                    <td>Social, Google, FB ads</td>
+                </tr>
+                <tr>
+                    <td>Launch Event</td>
+                    <td>Grand opening</td>
+                    <td>1.50</td>
+                    <td>Media, influencers, catering</td>
+                </tr>
+                <tr>
+                    <td>Outdoor Ads</td>
+                    <td>Hoardings, bus ads</td>
+                    <td>1.50</td>
+                    <td>Metro branding</td>
+                </tr>
+                <tr style="background: #d4edda; font-weight: bold;">
+                    <td colspan="2"><strong>TOTAL INVESTMENT</strong></td>
+                    <td><strong>100.00</strong></td>
+                    <td>₹1 Crore fully allocated</td>
+                </tr>
+            </tbody>
+        </table>
+        
+        <div class="note">
+            <p><strong>Capital Efficiency Note:</strong> ₹33L is security deposit (refundable) + inventory (sellable). Real sunk cost is ~₹67L.</p>
         </div>
     </div>
 
-    <h2>7. Competitive Positioning: ElectricPe vs. ChargeZone</h2>
-
-    <table class="competitive-table">
-        <thead>
-            <tr>
-                <th style="width: 20%;">Dimension</th>
-                <th style="width: 40%;">ChargeZone (TecSo)</th>
-                <th style="width: 40%;">ElectricPe</th>
-            </tr>
-        </thead>
-        <tbody>
-            <tr>
-                <td><strong>Core Business Model</strong></td>
-                <td>Pure-play charging infrastructure provider operating COCO (80%) and franchise (20%) networks. Revenue from hardware sales, per-kWh charging fees, and Energy-as-a-Service contracts</td>
-                <td>Integrated EV solutions platform combining vehicle retail, charging aggregation, and ownership services. Multi-revenue stream model: sales margins, charging subscriptions, financing commissions, installation services</td>
-            </tr>
-            <tr>
-                <td><strong>Market Positioning</strong></td>
-                <td>B2B-focused: targets highway corridors, fleet operators (buses/trucks), and enterprise clients needing high-throughput fast charging (150kW+). Emphasis on infrastructure scale and reliability</td>
-                <td>Consumer-centric B2C model targeting retail EV buyers (two-wheelers, personal vehicles) through integrated ownership experience. Also serves B2B fleet needs via corporate partnerships. Focus on customer education and end-to-end service delivery</td>
-            </tr>
-            <tr>
-                <td><strong>Network Scale</strong></td>
-                <td>Owns/operates 3,500+ charging points across 1,500+ stations in 37 cities. Aggressive expansion roadmap targeting 1 million chargers by 2030. Heavy investment in proprietary fast-charging technology</td>
-                <td>Asset-light aggregator model: provides app-based access to 25,000+ public chargers nationwide through partner integrations. Own physical presence limited to mobility centres. Prioritizes network breadth over infrastructure ownership</td>
-            </tr>
-            <tr>
-                <td><strong>Customer Experience</strong></td>
-                <td>Transactional charging service—pay-per-use model with premium pricing for fast charging. Limited customer touchpoints beyond charging stations. App focused on station locating and payment processing</td>
-                <td>Holistic ownership journey: test drives, multi-brand comparison, financing assistance, 1-year free charging subscription, home charger installation, after-sales servicing. Mobility centres serve as community hubs and education centers</td>
-            </tr>
-            <tr>
-                <td><strong>Revenue Diversification</strong></td>
-                <td>Concentrated revenue: 65% from charging fees, 25% hardware sales, 10% franchising/licensing. High capital intensity with longer payback periods (4-5 years per station)</td>
-                <td>Diversified streams: 40% vehicle sales, 25% charging subscription/revenue share, 20% financing/insurance commissions, 15% services. Lower capital requirements, faster ROI (breakeven within 12-18 months)</td>
-            </tr>
-            <tr>
-                <td><strong>Strategic Partnerships</strong></td>
-                <td>Deep OEM integrations (Audi, Hyundai, MG, Mahindra) for co-branded charging infrastructure. Fleet contracts with VolvoEicher, Ashok Leyland. Backed by Macquarie infrastructure fund</td>
-                <td>Multi-brand OEM partnerships (Ola, Ather, TVS, Hero) for vehicle retail. Financial partnerships (Greaves Finance) for accessible credit. Corporate tie-ups (NoBroker, JSW) for customer acquisition</td>
-            </tr>
-            <tr>
-                <td><strong>Competitive Advantage</strong></td>
-                <td>Proprietary 150kW+ fast-charging technology ensuring reliability. Pan-India highway coverage crucial for long-distance travel enablement. ChargeCloud CMS platform for fleet management</td>
-                <td>One-stop EV ownership solution eliminating customer journey fragmentation. Free charging (15K+ stations) bundled with purchase reduces acquisition barrier. Rapid urban expansion (30% MoM growth) building brand visibility</td>
-            </tr>
-        </tbody>
-    </table>
-
-    <p><strong>Strategic Implications:</strong> ChargeZone and ElectricPe operate in complementary rather than directly competitive spaces. ChargeZone's infrastructure-heavy model targets commercial applications requiring high-power, high-utilization charging (highways, logistics hubs, public transport). ElectricPe addresses the consumer pain point of fragmented EV ownership—bringing together vehicle selection, financing, charging access, and service under unified brand experience. In Hyderabad context, ElectricPe can leverage ChargeZone's expanding fast-charging network (via app integration) while focusing competitive energy on multi-brand retail showrooms and customer education—areas where pure infrastructure players lack presence.</p>
-
-    <h2>8. Business Model & Revenue Architecture</h2>
-
-    <h3>8.1 Revenue Stream Breakdown</h3>
-    <div class="highlight-box">
-        <p><strong>Primary Revenue: Vehicle Sales (40% of total revenue)</strong></p>
-        <ul>
-            <li>Dealer margins on EV sales: 8-12% on two-wheelers (₹6,000-15,000 per unit), 5-8% on four-wheelers (₹40,000-80,000 per unit)</li>
-            <li>Accessory sales: Helmets, charging cables, vehicle covers (30-40% margins)</li>
-            <li>Extended warranty packages: ₹3,000-8,000 per contract, 60% margin</li>
-        </ul>
-
-        <p><strong>Charging Ecosystem (25% of revenue)</strong></p>
-        <ul>
-            <li>Post-subscription charging revenue: 15-20% commission on per-session charging fees after initial free year</li>
-            <li>Premium charging tiers: Fast-charging access at select locations (₹499/month subscription)</li>
-            <li>B2B fleet charging contracts: Dedicated charging slots for commercial users (₹12-18/kWh with revenue share)</li>
-        </ul>
-
-        <p><strong>Financial Services (20% of revenue)</strong></p>
-        <ul>
-            <li>Financing commission: 2-3% of loan value from Greaves Finance and banking partners</li>
-            <li>Insurance referral fees: ₹1,500-3,000 per policy sold</li>
-            <li>Buy-back guarantee programs: Margin on vehicle resale after 3-year period</li>
-        </ul>
-
-        <p><strong>Installation & Services (15% of revenue)</strong></p>
-        <ul>
-            <li>Home charger installation: ₹12,000-25,000 per installation (50% margin)</li>
-            <li>Annual maintenance contracts: ₹4,000-8,000/year for two-wheelers (65% margin)</li>
-            <li>Battery health diagnostics and servicing: ₹1,500-3,000 per service</li>
-            <li>Vehicle retrofit services: Charging port upgrades, software updates</li>
-        </ul>
+    <div class="section">
+        <h2>3. Team & Monthly Operating Costs</h2>
+        
+        <h3>3.1 Launch Team (6 People)</h3>
+        
+        <table>
+            <thead>
+                <tr>
+                    <th>Role</th>
+                    <th>Salary (₹)</th>
+                    <th>Why Critical</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Centre Manager</td>
+                    <td>60,000</td>
+                    <td>Owns P&L, manages team, govt liaison</td>
+                </tr>
+                <tr>
+                    <td>Senior Sales Executive</td>
+                    <td>35,000 + 2%</td>
+                    <td>Experienced closer, trains juniors</td>
+                </tr>
+                <tr>
+                    <td>Sales Executives (2)</td>
+                    <td>25,000 + 1.5% each</td>
+                    <td>Front-line, test drives, follow-ups</td>
+                </tr>
+                <tr>
+                    <td>Service Technician</td>
+                    <td>30,000</td>
+                    <td>Level-2 certified, PDI, training</td>
+                </tr>
+                <tr>
+                    <td>Front Desk/CRM</td>
+                    <td>20,000</td>
+                    <td>Reception, CRM, inventory, admin</td>
+                </tr>
+                <tr style="background: #e8f5e9; font-weight: bold;">
+                    <td>TOTAL BASE</td>
+                    <td>1,70,000</td>
+                    <td>Plus variable commissions</td>
+                </tr>
+            </tbody>
+        </table>
+        
+        <h3>3.2 Monthly Operating Expenses</h3>
+        
+        <table>
+            <thead>
+                <tr>
+                    <th>Category</th>
+                    <th>Month 1-3</th>
+                    <th>Month 7-12</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Staff Salaries</td>
+                    <td>₹1,70,000</td>
+                    <td>₹2,60,000</td>
+                </tr>
+                <tr>
+                    <td>Commissions</td>
+                    <td>₹15,000</td>
+                    <td>₹50,000</td>
+                </tr>
+                <tr>
+                    <td>Rent</td>
+                    <td>₹2,75,000</td>
+                    <td>₹2,75,000</td>
+                </tr>
+                <tr>
+                    <td>Electricity</td>
+                    <td>₹45,000</td>
+                    <td>₹65,000</td>
+                </tr>
+                <tr>
+                    <td>Marketing Digital</td>
+                    <td>₹1,00,000</td>
+                    <td>₹60,000</td>
+                </tr>
+                <tr>
+                    <td>Marketing Offline</td>
+                    <td>₹50,000</td>
+                    <td>₹35,000</td>
+                </tr>
+                <tr>
+                    <td>Other Opex</td>
+                    <td>₹80,000</td>
+                    <td>₹1,00,000</td>
+                </tr>
+                <tr style="background: #fff3cd; font-weight: bold;">
+                    <td>TOTAL MONTHLY</td>
+                    <td>₹5,90,000</td>
+                    <td>₹6,70,000</td>
+                </tr>
+            </tbody>
+        </table>
     </div>
 
-    <h3>8.2 Unit Economics & Profitability Pathway</h3>
-    <p><strong>Assumed Monthly Performance (Months 6-12 post-launch):</strong></p>
-    <ul>
-        <li>Vehicle Sales: 35 two-wheelers (@avg ₹95,000) + 4 four-wheelers (@avg ₹12 lakhs) = ₹81.5L gross sales</li>
-        <li>Gross Margin: ₹6.8L (vehicle margins) + ₹2.2L (financing/insurance) + ₹1.8L (accessories/warranties) = ₹10.8L</li>
-        <li>Service Revenue: ₹3.5L (home installations) + ₹1.2L (AMC) + ₹0.8L (charging post-subscription) = ₹5.5L</li>
-        <li><strong>Total Monthly Revenue: ₹16.3L</strong></li>
-    </ul>
-
-    <p><strong>Operating Costs:</strong></p>
-    <ul>
-        <li>Personnel (12 staff): ₹5.2L (incl. salaries, benefits)</li>
-        <li>Rent & Utilities: ₹2.8L (assuming 3,000 sq ft @ ₹85/sq ft + utilities)</li>
-        <li>Marketing & Customer Acquisition: ₹2.5L</li>
-        <li>Inventory Carrying: ₹1.8L</li>
-        <li>Maintenance & Miscellaneous: ₹1.2L</li>
-        <li><strong>Total Monthly Opex: ₹13.5L</strong></li>
-    </ul>
-
-    <p><strong>Monthly EBITDA: ₹2.8L (17% margin)</strong> — indicating breakeven achievable by Month 6-7, with cumulative profitability by Month 10-12 after absorbing initial setup costs.</p>
-
-    <h3>8.3 Scaling Mechanisms</h3>
-    <p><strong>Network Effects:</strong> As ElectricPe's charging network expands and customer base grows, platform value increases non-linearly. More customers generate richer usage data, enabling personalized recommendations and targeted upselling. Larger user base also strengthens negotiating position with OEMs for exclusive models or preferential margins.</p>
-
-    <p><strong>Operational Leverage:</strong> Once initial centre establishes standard operating procedures and brand recognition, subsequent locations benefit from shared corporate infrastructure (central inventory, bulk purchasing, regional marketing). Hyderabad success provides replicable playbook for Tier-2 city expansion (Visakhapatnam, Vijayawada, Warangal).</p>
-
-    <p><strong>Data Monetization:</strong> Aggregated mobility patterns and charging behaviors represent valuable insights for urban planners, OEMs, and charging infrastructure developers. Anonymized data licensing could constitute 5-8% of future revenue as dataset reaches critical mass (50,000+ active users).</p>
-
-    <h2>9. Key Performance Indicators & Success Metrics</h2>
-
-    <table>
-        <thead>
-            <tr>
-                <th>Metric Category</th>
-                <th>KPI</th>
-                <th>Target (Month 6)</th>
-                <th>Target (Month 12)</th>
-            </tr>
-        </thead>
-        <tbody>
-            <tr>
-                <td rowspan="3"><strong>Sales Performance</strong></td>
-                <td>Monthly Vehicle Sales</td>
-                <td>35-40 units</td>
-                <td>55-60 units</td>
-            </tr>
-            <tr>
-                <td>Average Transaction Value</td>
-                <td>₹1.1L</td>
-                <td>₹1.3L</td>
-            </tr>
-            <tr>
-                <td>Foot Traffic to Purchase Conversion</td>
-                <td>12-15%</td>
-                <td>18-22%</td>
-            </tr>
-            <tr>
-                <td rowspan="3"><strong>Customer Engagement</strong></td>
-                <td>App Active Users (Monthly)</td>
-                <td>2,500+</td>
-                <td>6,000+</td>
-            </tr>
-            <tr>
-                <td>Test Drive Bookings</td>
-                <td>180-200/month</td>
-                <td>300-350/month</td>
-            </tr>
-            <tr>
-                <td>Net Promoter Score (NPS)</td>
-                <td>55+</td>
-                <td>65+</td>
-            </tr>
-            <tr>
-                <td rowspan="2"><strong>Operational Efficiency</strong></td>
-                <td>Charging Station Utilization</td>
-                <td>35-40%</td>
-                <td>50-60%</td>
-            </tr>
-            <tr>
-                <td>Service Ticket Resolution Time</td>
-                <td>&lt;48 hours</td>
-                <td>&lt;24 hours</td>
-            </tr>
-            <tr>
-                <td rowspan="2"><strong>Financial Health</strong></td>
-                <td>Customer Acquisition Cost (CAC)</td>
-                <td>₹8,000-10,000</td>
-                <td>₹6,000-7,500</td>
-            </tr>
-            <tr>
-                <td>Lifetime Value : CAC Ratio</td>
-                <td>3.5:1</td>
-                <td>5:1</td>
-            </tr>
-        </tbody>
-    </table>
-
-    <h2>10. Risk Mitigation & Contingency Planning</h2>
-
-    <h3>10.1 Market Risks</h3>
-    <p><strong>Risk: Policy Reversal or Subsidy Reduction</strong><br>
-    <em>Mitigation:</em> Diversify revenue beyond policy-dependent vehicle sales. Build strong service and charging subscription base providing recurring revenue insulated from purchase incentive changes. Maintain flexible cost structure allowing rapid scaling down if demand contracts. Hedge by targeting customers motivated by TCO rather than solely upfront subsidies.</p>
-
-    <p><strong>Risk: Intense Competition from OEM Direct-to-Consumer Models</strong><br>
-    <em>Mitigation:</em> Deepen multi-brand positioning as core differentiation—no single OEM can match cross-portfolio comparison shopping. Invest heavily in customer experience and post-purchase services where OEMs traditionally underperform. Build switching costs through loyalty programs and integrated charging subscriptions making ElectricPe ecosystem sticky.</p>
-
-    <h3>10.2 Operational Risks</h3>
-    <p><strong>Risk: Talent Retention in Rapidly Evolving EV Sector</strong><br>
-    <em>Mitigation:</em> Implement performance-based incentives (sales commissions, quarterly bonuses) and equity participation for senior staff. Create clear career progression pathways—top performers in Hyderabad centre advance to regional roles or new centre leadership. Foster learning culture through sponsored certifications and OEM training programs making ElectricPe attractive employer for growth-oriented professionals.</p>
-
-    <p><strong>Risk: Inventory Management and Working Capital Constraints</strong><br>
-    <em>Mitigation:</em> Negotiate consignment-based inventory agreements with OEMs where possible, minimizing capital lockup. Implement just-in-time ordering for fast-moving models based on real-time demand signals. Secure working capital credit lines (₹50-75L) from banking partners to smooth cash flow during high-growth phases. Target 30-day inventory turnover for two-wheelers, 45-day for four-wheelers.</p>
-
-    <h2>11. Strategic Recommendations & Future Roadmap</h2>
-
-    <div class="highlight-box">
-        <h3>Immediate Priorities (Month 0-6)</h3>
-        <ul>
-            <li><strong>Establish Brand Authority:</strong> Position Hyderabad mobility centre as "EV Education Hub"—host weekly workshops on EV technology, TCO calculators, and government incentive navigation. Invite media for test-drive reviews building third-party credibility</li>
-            <li><strong>Secure Fleet Partnerships:</strong> Target 3-5 anchor fleet customers (delivery services, cab aggregators) representing guaranteed monthly volume. Offer customized packages: bulk pricing, dedicated charging slots, priority servicing</li>
-            <li><strong>Optimize Conversion Funnel:</strong> Implement robust lead tracking from first touchpoint (social media ad, website visit) through test drive to purchase. A/B test different sales approaches and promotional offers, doubling down on highest-converting tactics</li>
-        </ul>
-
-        <h3>Expansion Phase (Month 7-18)</h3>
-        <ul>
-            <li><strong>Satellite Touchpoints:</strong> Once flagship centre demonstrates profitability, establish 2-3 smaller kiosks (500-800 sq ft) in high-traffic malls (Inorbit, Forum Sujana) focused purely on test drives and bookings. These feed into main centre for vehicle delivery and servicing, expanding reach at fraction of full centre cost</li>
-            <li><strong>Service Center Specialization:</strong> As installed base grows, consider dedicated service-only facility in cost-effective location (outskirts) handling maintenance, repairs, and home charger installations. Frees up prime retail space at main centre for customer-facing activities</li>
-            <li><strong>Geographic Replication:</strong> Use learnings to open second Hyderabad centre in underserved zone (East Hyderabad / LB Nagar corridor) or expand to nearby cities (Visakhapatnam, Vijayawada) where Telangana policy success is generating EV interest</li>
-        </ul>
-
-        <h3>Innovation Initiatives (Month 12+)</h3>
-        <ul>
-            <li><strong>Battery-as-a-Service Pilot:</strong> Partner with battery swapping networks (Sun Mobility, Bounce) to offer subscription-based battery leasing. Reduces upfront EV cost by 30-40%, addressing primary adoption barrier for price-sensitive segments</li>
-            <li><strong>Used EV Marketplace:</strong> Launch certified pre-owned EV program with buy-back guarantees. Addresses resale value concerns while creating additional inventory source and revenue stream (12-15% margins on used vehicle sales)</li>
-            <li><strong>Corporate EV-as-a-Service:</strong> Offer companies employee EV leasing programs bundled with charging and maintenance. Corporate HR departments outsource entire EV benefit administration to ElectricPe, generating high-value B2B2C channel</li>
-        </ul>
+    <div class="section">
+        <h2>4. Revenue Model & Unit Economics</h2>
+        
+        <h3>4.1 Vehicle Mix & Margins</h3>
+        
+        <table>
+            <thead>
+                <tr>
+                    <th>Segment</th>
+                    <th>Models</th>
+                    <th>Price</th>
+                    <th>Our Margin</th>
+                    <th>% of Sales</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Budget</td>
+                    <td>Ola S1 Air, Ampere</td>
+                    <td>₹70,000</td>
+                    <td>₹6,300</td>
+                    <td>20%</td>
+                </tr>
+                <tr>
+                    <td>Mid-Range</td>
+                    <td>TVS iQube, Bajaj, Hero</td>
+                    <td>₹1,00,000</td>
+                    <td>₹10,000</td>
+                    <td>45%</td>
+                </tr>
+                <tr>
+                    <td>Premium</td>
+                    <td>Ather 450X, Ola S1 Pro</td>
+                    <td>₹1,35,000</td>
+                    <td>₹14,850</td>
+                    <td>30%</td>
+                </tr>
+                <tr>
+                    <td>High-End</td>
+                    <td>Ather Apex, Simple One</td>
+                    <td>₹1,70,000</td>
+                    <td>₹15,300</td>
+                    <td>5%</td>
+                </tr>
+            </tbody>
+        </table>
+        
+        <div class="calculation-box">
+<p><strong>Weighted Average Revenue Per Vehicle:</strong></p>
+<p>Budget: 20% × ₹6,300 = ₹1,260
+Mid: 45% × ₹10,000 = ₹4,500
+Premium: 30% × ₹14,850 = ₹4,455
+High: 5% × ₹15,300 = ₹765</p>
+<p><span class="formula">Average Margin = ₹10,980 (~₹11,000)</span></p>
+        </div>
+        
+        <h3>4.2 Additional Revenue Streams</h3>
+        
+        <table>
+            <thead>
+                <tr>
+                    <th>Stream</th>
+                    <th>Per Unit</th>
+                    <th>Attach Rate</th>
+                    <th>Monthly (35 sales)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Extended Warranty</td>
+                    <td>₹4,500</td>
+                    <td>35%</td>
+                    <td>₹55,125</td>
+                </tr>
+                <tr>
+                    <td>Insurance Commission</td>
+                    <td>₹1,800</td>
+                    <td>90%</td>
+                    <td>₹56,700</td>
+                </tr>
+                <tr>
+                    <td>Financing Commission</td>
+                    <td>₹2,500</td>
+                    <td>60%</td>
+                    <td>₹52,500</td>
+                </tr>
+                <tr>
+                    <td>Accessories</td>
+                    <td>₹3,200</td>
+                    <td>75%</td>
+                    <td>₹84,000</td>
+                </tr>
+                <tr>
+                    <td>Home Charger Install</td>
+                    <td>₹18,000</td>
+                    <td>15%</td>
+                    <td>₹9,450</td>
+                </tr>
+                <tr>
+                    <td>AMC Contracts</td>
+                    <td>₹5,500</td>
+                    <td>25%</td>
+                    <td>₹48,125</td>
+                </tr>
+                <tr style="background: #d4edda; font-weight: bold;">
+                    <td>TOTAL ADD-ONS</td>
+                    <td colspan="2">₹8,740/vehicle</td>
+                    <td>₹3,05,900</td>
+                </tr>
+            </tbody>
+        </table>
+        
+        <p><strong>Total Revenue Per Vehicle:</strong> ₹11,000 (margin) + ₹8,740 (add-ons) = <span class="formula">₹19,740</span></p>
     </div>
 
-    <h2>12. Conclusion: Capitalizing on Hyderabad's EV Inflection Point</h2>
+    <div class="section">
+        <h2>5. Customer Acquisition & LTV Analysis</h2>
+        
+        <h3>5.1 Marketing Budget Allocation</h3>
+        
+        <table>
+            <thead>
+                <tr>
+                    <th>Channel</th>
+                    <th>Budget</th>
+                    <th>Expected Performance</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Google Search Ads</td>
+                    <td>₹30,000</td>
+                    <td>150-200 clicks → 2-3 conversions</td>
+                </tr>
+                <tr>
+                    <td>Facebook/Instagram</td>
+                    <td>₹35,000</td>
+                    <td>50K impressions → 2-3 conversions</td>
+                </tr>
+                <tr>
+                    <td>YouTube Pre-Roll</td>
+                    <td>₹20,000</td>
+                    <td>Brand awareness, 100K+ views</td>
+                </tr>
+                <tr>
+                    <td>Local Influencers</td>
+                    <td>₹25,000</td>
+                    <td>5-8 leads per influencer</td>
+                </tr>
+                <tr>
+                    <td>Bus/Metro Ads</td>
+                    <td>₹20,000</td>
+                    <td>Brand visibility, walk-ins</td>
+                </tr>
+                <tr>
+                    <td>Mall Activations</td>
+                    <td>₹15,000</td>
+                    <td>Direct test-drive bookings</td>
+                </tr>
+                <tr>
+                    <td>Other Channels</td>
+                    <td>₹20,000</td>
+                    <td>Society partnerships, SEO, email</td>
+                </tr>
+                <tr style="background: #e8f5e9; font-weight: bold;">
+                    <td>TOTAL MARKETING</td>
+                    <td>₹1,65,000</td>
+                    <td>Reduces to ₹1.2L by Month 7-12</td>
+                </tr>
+            </tbody>
+        </table>
+        
+        <h3>5.2 CAC & LTV Calculation</h3>
+        
+        <div class="calculation-box">
+<p><strong>Customer Acquisition Cost (Month 4-6):</strong></p>
+<p>Marketing Spend: ₹1,40,000/month
+Sales Team Cost: ₹1,00,000/month
+Events & Misc: ₹15,000/month
+Total Acquisition Spend: ₹2,55,000
 
-    <p>Hyderabad stands at a critical inflection point in its EV journey—government policy, infrastructure development, and consumer awareness are simultaneously reaching critical mass. ElectricPe's mobility centre model uniquely addresses the market's current pain points: fragmented customer experience, limited multi-brand comparison, and persistent range anxiety. By delivering an integrated solution spanning vehicle selection, financing, charging access, and ownership support, ElectricPe can capture significant market share during this formative growth phase.</p>
+Monthly Sales: 20 vehicles
+<span class="formula">CAC = ₹2,55,000 / 20 = ₹12,750</span>
 
-    <p>The strategy outlined leverages Hyderabad's demographic strengths (tech-savvy, affluent population), capitalizes on policy tailwinds (100% tax waivers, charging subsidies), and fills infrastructure gaps (underpenetrated residential areas, fleet charging needs). Success hinges on flawless execution across three dimensions: (1) <strong>Operational excellence</strong>—delivering superior customer experience that builds word-of-mouth advocacy, (2) <strong>Strategic partnerships</strong>—aligning with OEMs, financiers, and fleet operators to create integrated value propositions, and (3) <strong>Data-driven optimization</strong>—continuously refining offerings based on customer behavior insights.</p>
+Target by Month 12: ₹9,500 (as organic grows)</p>
 
-    <p>With disciplined execution, the Hyderabad mobility centre can achieve profitability within 12 months while establishing the playbook for rapid replication across India's Tier-1 and Tier-2 cities. The market opportunity is substantial—India's EV market projected to reach $54 billion by 2025 with less than 6% penetration today. ElectricPe's first-mover advantage in integrated mobility centres positions the company to capture disproportionate share of this explosive growth trajectory.</p>
+<p><strong>Lifetime Value (3-Year):</strong></p>
+<p>Year 1 Purchase: ₹19,740
+Year 2-3 Services: ₹6,000/year
+Charging Revenue: ₹1,800/year (post-free period)
+Referrals Generated: ₹5,922 (avg 0.3 per customer)
 
-    <div style="margin-top: 40px; padding: 20px; background: linear-gradient(135deg, #1a472a 0%, #2ecc71 100%); color: white; border-radius: 8px; text-align: center;">
-        <h3 style="color: white; margin-top: 0;">Ready to Electrify Hyderabad</h3>
-        <p style="font-size: 12pt; margin-bottom: 0;">Strategic foundation for sustainable growth in India's fastest-evolving mobility ecosystem</p>
+<span class="formula">Total 3-Year LTV = ₹37,662</span>
+
+<strong>LTV:CAC Ratio:</strong>
+Month 4-6: ₹37,662 / ₹12,750 = 2.95:1
+Month 12: ₹37,662 / ₹9,500 = 3.97:1
+Year 2-3: ₹37,662 / ₹7,000 = 5.38:1
+
+Industry benchmark: 3:1 acceptable, 5:1 excellent</p>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>6. Three-Year Financial Projections</h2>
+        
+        <h3>6.1 Year 1 - Building Foundation (Burn Phase)</h3>
+        
+        <table>
+            <thead>
+                <tr>
+                    <th>Quarter</th>
+                    <th>Units</th>
+                    <th>Revenue</th>
+                    <th>Opex</th>
+                    <th>EBITDA</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Q1 (M1-3)</td>
+                    <td>25</td>
+                    <td>₹4.94L</td>
+                    <td>₹17.73L</td>
+                    <td>-₹12.79L</td>
+                </tr>
+                <tr>
+                    <td>Q2 (M4-6)</td>
+                    <td>58</td>
+                    <td>₹11.45L</td>
+                    <td>₹18.09L</td>
+                    <td>-₹6.64L</td>
+                </tr>
+                <tr>
+                    <td>Q3 (M7-9)</td>
+                    <td>84</td>
+                    <td>₹16.58L</td>
+                    <td>₹20.10L</td>
+                    <td>-₹3.52L</td>
+                </tr>
+                <tr>
+                    <td>Q4 (M10-12)</td>
+                    <td>105</td>
+                    <td>₹20.73L</td>
+                    <td>₹20.10L</td>
+                    <td>+₹0.63L</td>
+                </tr>
+                <tr style="background: #fff3cd; font-weight: bold;">
+                    <td>Year 1 Total</td>
+                    <td>272</td>
+                    <td>₹53.69L</td>
+                    <td>₹76.02L</td>
+                    <td>-₹22.33L</td>
+                </tr>
+            </tbody>
+        </table>
+        
+        <div class="warning">
+            <p><strong>Year 1 Reality:</strong> Burning ₹22.33L operating + ₹1Cr setup. BUT by Q4, we hit monthly EBITDA positive. Trajectory is right. Remember: ₹33L of setup is tied in deposit/inventory - not fully sunk.</p>
+        </div>
+        
+        <h3>6.2 Year 2 - Path to Profitability</h3>
+        
+        <table>
+            <thead>
+                <tr>
+                    <th>Quarter</th>
+                    <th>Units</th>
+                    <th>Revenue</th>
+                    <th>Opex</th>
+                    <th>EBITDA</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Q1</td>
+                    <td>108</td>
+                    <td>₹21.32L</td>
+                    <td>₹21.30L</td>
+                    <td>+₹0.02L</td>
+                </tr>
+                <tr>
+                    <td>Q2</td>
+                    <td>114</td>
+                    <td>₹22.50L</td>
+                    <td>₹21.60L</td>
+                    <td>+₹0.90L</td>
+                </tr>
+                <tr>
+                    <td>Q3</td>
+                    <td>126</td>
+                    <td>₹24.87L</td>
+                    <td>₹22.20L</td>
+                    <td>+₹2.67L</td>
+                </tr>
+                <tr>
+                    <td>Q4</td>
+                    <td>132</td>
+                    <td>₹26.06L</td>
+                    <td>₹22.50L</td>
+                    <td>+₹3.56L</td>
+                </tr>
+                <tr style="background: #d4edda; font-weight: bold;">
+                    <td>Year 2 Total</td>
+                    <td>480</td>
+                    <td>₹94.76L</td>
+                    <td>₹87.60L</td>
+                    <td>+₹7.16L</td>
+                </tr>
+            </tbody>
+        </table>
+        
+        <div class="success">
+            <p><strong>Year 2 Milestone:</strong> Operating profitability achieved! ₹7.16L EBITDA. Cumulative loss reduces to ₹16.17L.</p>
+        </div>
+        
+        <h3>6.3 Year 3 - Scaling & Strong Profitability</h3>
+        
+        <table>
+            <thead>
+                <tr>
+                    <th>Quarter</th>
+                    <th>Units</th>
+                    <th>Revenue</th>
+                    <th>Opex</th>
+                    <th>EBITDA</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Q1</td>
+                    <td>135</td>
+                    <td>₹28.76L</td>
+                    <td>₹23.40L</td>
+                    <td>₹5.36L</td>
+                </tr>
+                <tr>
+                    <td>Q2</td>
+                    <td>138</td>
+                    <td>₹29.55L</td>
+                    <td>₹23.70L</td>
+                    <td>₹5.85L</td>
+                </tr>
+                <tr>
+                    <td>Q3</td>
+                    <td>144</td>
+                    <td>₹31.03L</td>
+                    <td>₹24.30L</td>
+                    <td>₹6.73L</td>
+                </tr>
+                <tr>
+                    <td>Q4</td>
+                    <td>150</td>
+                    <td>₹32.41L</td>
+                    <td>₹24.90L</td>
+                    <td>₹7.51L</td>
+                </tr>
+                <tr style="background: #d4edda; font-weight: bold;">
+                    <td>Year 3 Total</td>
+                    <td>567</td>
+                    <td>₹1.22 Cr</td>
+                    <td>₹96.30L</td>
+                    <td>₹25.44L</td>
+                </tr>
+            </tbody>
+        </table>
+        
+        <div class="highlight">
+            <p><strong>Year 3 EBITDA Margin:</strong> ₹25.44L / ₹1.22Cr = <span class="formula">20.9%</span></p>
+            <p>This is excellent for auto retail. Traditional dealerships: 8-12%. We're higher because of multi-brand power, service revenue, and add-on contributions.</p>
+        </div>
+        
+        <h3>6.4 Three-Year Summary</h3>
+        
+        <table>
+            <thead>
+                <tr>
+                    <th>Metric</th>
+                    <th>Year 1</th>
+                    <th>Year 2</th>
+                    <th>Year 3</th>
+                    <th>Total</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Vehicles Sold</td>
+                    <td>272</td>
+                    <td>480</td>
+                    <td>567</td>
+                    <td>1,319</td>
+                </tr>
+                <tr>
+                    <td>Revenue</td>
+                    <td>₹53.69L</td>
+                    <td>₹94.76L</td>
+                    <td>₹1.22Cr</td>
+                    <td>₹2.70Cr</td>
+                </tr>
+                <tr>
+                    <td>EBITDA</td>
+                    <td>-₹22.33L</td>
+                    <td>+₹7.16L</td>
+                    <td>+₹25.44L</td>
+                    <td>+₹10.27L</td>
+                </tr>
+                <tr>
+                    <td>EBITDA %</td>
+                    <td>-41.6%</td>
+                    <td>+7.6%</td>
+                    <td>+20.9%</td>
+                    <td>+3.8%</td>
+                </tr>
+                <tr style="background: #fff3cd;">
+                    <td>Cumulative Cash</td>
+                    <td>-₹1.22Cr</td>
+                    <td>-₹1.15Cr</td>
+                    <td>-₹89.56L</td>
+                    <td>Payback M36-40</td>
+                </tr>
+            </tbody>
+        </table>
+        
+        <div class="calculation-box">
+<p><strong>Payback Period:</strong></p>
+<p>Total Investment: ₹1.00Cr (setup) + ₹22.33L (Y1 loss) = ₹1.2233Cr
+
+Recovery:
+Year 2: +₹7.16L
+Year 3: +₹25.44L
+Total by Y3 end: ₹32.60L
+
+Remaining: ₹89.73L
+
+At Year 4 run rate (~₹25L+ EBITDA):
+<span class="formula">Full Payback: Month 36-40 (Early Year 4)</span>
+
+Year 4+ will be more profitable due to:
+- Fixed costs absorbed
+- Service revenue from 1,300+ customers
+- Potential second location
+</p>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>7. Sales Funnel & Key Metrics</h2>
+        
+        <h3>7.1 Monthly Sales Funnel Targets</h3>
+        
+        <table>
+            <thead>
+                <tr>
+                    <th>Metric</th>
+                    <th>Month 1-3</th>
+                    <th>Month 7-12</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Showroom Walk-ins</td>
+                    <td>40-50/week</td>
+                    <td>80-100/week</td>
+                </tr>
+                <tr>
+                    <td>Test-Drive Bookings</td>
+                    <td>20-25/week</td>
+                    <td>50-65/week</td>
+                </tr>
+                <tr>
+                    <td>Test-Drive Completion</td>
+                    <td>85%</td>
+                    <td>92%</td>
+                </tr>
+                <tr>
+                    <td>Conversion Rate</td>
+                    <td>15-18%</td>
+                    <td>28-32%</td>
+                </tr>
+                <tr>
+                    <td>Avg Decision Time</td>
+                    <td>3-4 weeks</td>
+                    <td>2 weeks</td>
+                </tr>
+            </tbody>
+        </table>
+        
+        <h3>7.2 Customer Success Metrics</h3>
+        
+        <table>
+            <thead>
+                <tr>
+                    <th>Metric</th>
+                    <th>Target</th>
+                    <th>How Measured</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Net Promoter Score</td>
+                    <td>>60 (Y1), >70 (Y2+)</td>
+                    <td>Post-delivery survey (D7, D30)</td>
+                </tr>
+                <tr>
+                    <td>Google Reviews</td>
+                    <td>>4.5 stars</td>
+                    <td>Monitor weekly, respond to all</td>
+                </tr>
+                <tr>
+                    <td>Service Wait Time</td>
+                    <td><48 hours</td>
+                    <td>Booking system data</td>
+                </tr>
+                <tr>
+                    <td>Referral Rate</td>
+                    <td>18% (Y1), 25% (Y3)</td>
+                    <td>Track source in CRM</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="section">
+        <h2>8. Risk Analysis & Mitigation</h2>
+        
+        <table>
+            <thead>
+                <tr>
+                    <th>Risk</th>
+                    <th>Probability</th>
+                    <th>Impact</th>
+                    <th>Mitigation</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>FAME subsidies cut further</td>
+                    <td>Medium (40%)</td>
+                    <td>High</td>
+                    <td>Focus on TCO messaging, better OEM margins, push financing</td>
+                </tr>
+                <tr>
+                    <td>Telangana waiver ends</td>
+                    <td>Low (15%)</td>
+                    <td>Medium</td>
+                    <td>Build brand before policy change, diversify revenue</td>
+                </tr>
+                <tr>
+                    <td>Key staff leaves</td>
+                    <td>Medium (30%)</td>
+                    <td>High</td>
+                    <td>Competitive comp + ESOP, document SOPs, cross-train</td>
+                </tr>
+                <tr>
+                    <td>OEM supply delays</td>
+                    <td>High (50%)</td>
+                    <td>Medium</td>
+                    <td>Diverse OEMs, realistic expectations, ready stock buffer</td>
+                </tr>
+                <tr>
+                    <td>Local competition</td>
+                    <td>Medium (40%)</td>
+                    <td>Medium</td>
+                    <td>First-mover advantage, best location, superior service</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="section">
+        <h2>9. GTM Strategy - Month by Month</h2>
+        
+        <h3>9.1 Pre-Launch (Months -2 to 0)</h3>
+        
+        <p><strong>Month -2:</strong> Finalize location, sign lease, start interior work. Hire core team (Manager + 2 sales + 1 tech). Launch "Coming Soon" teaser (₹20K budget).</p>
+        
+        <p><strong>Month -1:</strong> Complete setup, display vehicles arrive, test fleet registration. Soft launch with 50 friends/family. Ramp marketing - Google/FB ads live, influencer outreach.</p>
+        
+        <h3>9.2 Launch Month</h3>
+        
+        <p><strong>Week 1 - Grand Opening:</strong> Saturday event with govt officials, OEM reps, media. Test-drive bookings, VR demos, EV quiz. First 10 buyers get ₹10K discount. Target: 2 sales on day, 15-20 bookings.</p>
+        
+        <p><strong>Week 2-4:</strong> Aggressive follow-ups, daily social posts, weekend mall activation. <strong>Month 1 Target: 5 vehicles</strong></p>
+        
+        <h3>9.3 Growth Phase (Months 2-6)</h3>
+        
+        <p><strong>Month 2-3:</strong> YouTube reviews, 3 influencer partnerships, launch referral program, corporate outreach. <strong>Target: 8-12 vehicles/month</strong></p>
+        
+        <p><strong>Month 4-6:</strong> First customer meetup, expand to 10 residential societies, optimize Google Ads, add junior sales. <strong>Target: 16-22 vehicles/month</strong></p>
+        
+        <h3>9.4 Maturity (Months 7-12)</h3>
+        
+        <p><strong>Month 7-9:</strong> Festival campaigns, fleet deal closes (15-20 bulk), hire fleet manager. <strong>Target: 26-30 vehicles/month</strong></p>
+        
+        <p><strong>Month 10-12:</strong> Diwali mega push, year-end clearance, plan second location recce, corporate gifting. <strong>Target: 32-38 vehicles/month</strong></p>
+    </div>
+
+    <div class="section">
+        <h2>10. Why This Will Succeed</h2>
+        
+        <h3>10.1 The Right Market at the Right Time</h3>
+        <p>Telangana's policy creating 60% YoY growth isn't hype - it's real demand. EVs now make financial sense even without environmental angle.</p>
+        
+        <h3>10.2 ElectricPe's Model Solves Real Problems</h3>
+        <p>Ola's collapse showed product alone isn't enough. We solve: choice (multi-brand), range anxiety (15K+ network), service (dedicated team).</p>
+        
+        <h3>10.3 Economics are Sound</h3>
+        <p>Year 1 burns ₹22L but Q4 goes EBITDA positive. Year 2: ₹7L profit. Year 3: ₹25L at 21% margin. Payback in 36-40 months with ₹1Cr investment.</p>
+        
+        <h3>10.4 Defensible Advantages</h3>
+        <ul>
+            <li>Best location in Gachibowli (locked in)</li>
+            <li>ElectricPe's national network (local can't match)</li>
+            <li>Multi-brand model (OEM stores can't offer)</li>
+            <li>First-mover in this format in Hyderabad</li>
+        </ul>
+        
+        <h3>10.5 Critical Success Factors</h3>
+        
+        <div class="highlight">
+            <p><strong>Win with these 5:</strong></p>
+            <ol>
+                <li><strong>Nail Customer Experience:</strong> Every interaction flawless. Word of mouth makes or breaks us.</li>
+                <li><strong>Manage Cash Tightly:</strong> Weekly P&L reviews, monthly projections, zero waste.</li>
+                <li><strong>Build Right Team:</strong> Hire for attitude, train for skill. Retain with fair comp + growth.</li>
+                <li><strong>Market Smartly:</strong> Digital + local, skip expensive TV. Focus Google, social, influencers.</li>
+                <li><strong>Stay Close to Customers:</strong> Monthly meetups, responsive WhatsApp, personal follow-ups.</li>
+            </ol>
+        </div>
+        
+        <h3>10.6 Immediate Next Steps (30 Days)</h3>
+        
+        <table>
+            <thead>
+                <tr>
+                    <th>Priority</th>
+                    <th>Action</th>
+                    <th>Timeline</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr style="background: #fff3cd;">
+                    <td>P0</td>
+                    <td>Finalize Gachibowli location, sign MoU</td>
+                    <td>Week 1</td>
+                </tr>
+                <tr style="background: #fff3cd;">
+                    <td>P0</td>
+                    <td>Hire Centre Manager</td>
+                    <td>Week 2</td>
+                </tr>
+                <tr style="background: #fff3cd;">
+                    <td>P0</td>
+                    <td>Secure ₹1Cr funding tranche</td>
+                    <td>Week 1</td>
+                </tr>
+                <tr>
+                    <td>P1</td>
+                    <td>Finalize OEM partnerships (Ola, Ather, TVS, Bajaj, Hero)</td>
+                    <td>Week 2-3</td>
+                </tr>
+                <tr>
+                    <td>P1</td>
+                    <td>Start interior design, get 3 contractor quotes</td>
+                    <td>Week 2</td>
+                </tr>
+                <tr>
+                    <td>P1</td>
+                    <td>TSSPDCL application for 100kW power</td>
+                    <td>Week 3</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="section" style="background: linear-gradient(135deg, #1a472a 0%, #2ecc71 100%); color: white;">
+        <h2 style="color: white; border-left-color: white;">Conclusion: Let's Build This</h2>
+        
+        <p>Look, Year 1 will be tough. You're burning cash, figuring out operations, dealing with surprises. There will be days when you question this decision.</p>
+        
+        <p>But here's what I know: The EV transition in India is inevitable. Hyderabad's policy is as good as it gets. ElectricPe's model solves real customer problems. And the unit economics work - based on real comps and conservative assumptions, not spreadsheet fantasy.</p>
+        
+        <p>By Month 18-20, you hit breakeven. By Year 3, you're generating ₹25+ lakhs annual profit from ONE location. That's when you scale - Kukatpally in Year 3, Vizag in Year 4. The playbook you build here becomes repeatable.</p>
+        
+        <p>Most importantly: You're not just building a business. You're part of India's biggest transportation transformation in 70 years.</p>
+        
+        <p style="text-align: center; font-size: 20px; margin-top: 30px; font-weight: bold;">
+            Let's make Hyderabad electric. ⚡
+        </p>
     </div>
 
 </body>
